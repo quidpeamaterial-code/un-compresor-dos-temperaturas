@@ -1,0 +1,572 @@
+  .lam {
+    font-family: Roboto, Arial, sans-serif;
+    color: #2B3440;
+    width: 1376px;
+    height: 768px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 46px 56px 48px 56px;
+    background: linear-gradient(180deg, #FFFFFF 0%, #EEF2F5 100%);
+  }
+
+  .titulo {
+    margin: 0 0 28px 0;
+    font-family: 'Roboto Condensed', 'Arial Narrow', Arial, sans-serif;
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #5B6B82;
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .titulo::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 44px;
+    border-radius: 4px;
+    background: #2E86C8;
+    flex: 0 0 auto;
+  }
+
+  .contenido {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: flex;
+  }
+
+  .img-card {
+    background: #FFFFFF;
+    border-radius: 20px;
+    border: 2px solid #DCE7F0;
+    box-shadow: 0 4px 16px rgba(43, 52, 64, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    overflow: hidden;
+  }
+
+  .img-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+
+  .lam math {
+    font-family: 'Cambria Math', 'STIX Two Math', 'Times New Roman', serif;
+    color: #2B3440;
+  }
+
+  /* ================= s02: HUMEDAD RELATIVA ================= */
+  #s02 .contenido {
+    gap: 44px;
+    align-items: center;
+  }
+
+  #s02 .col-izq {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  #s02 .eq-box {
+    background: #FFFFFF;
+    border: 2px solid #D8E7F3;
+    border-top: 6px solid #2E86C8;
+    border-radius: 20px;
+    padding: 28px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #s02 .eq-box math {
+    font-size: 62px;
+    color: #2E86C8;
+  }
+
+  #s02 .frase {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #2B3440;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  #s02 .destacado {
+    background: #EAF5FC;
+    border-left: 8px solid #2E86C8;
+    border-radius: 0 18px 18px 0;
+    padding: 24px 28px;
+    font-size: 29px;
+    line-height: 1.42;
+    color: #2B3440;
+  }
+
+  #s02 .destacado b {
+    color: #2E86C8;
+  }
+
+  #s02 .col-der {
+    flex: 0 0 560px;
+    height: 460px;
+  }
+
+  /* ================= s04: DESHIDRATACIÓN DEL PLÁTANO ================= */
+  #s04 .contenido {
+    gap: 44px;
+    align-items: stretch;
+  }
+
+  #s04 .col-izq {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  #s04 .dato-card {
+    background: #FFFFFF;
+    border: 2px solid #D8E7F3;
+    border-left: 8px solid #8FD3F4;
+    border-radius: 20px;
+    padding: 24px 32px;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+  }
+
+  #s04 .dato-num {
+    font-family: 'Roboto Condensed', 'Arial Narrow', Arial, sans-serif;
+    font-size: 122px;
+    font-weight: 700;
+    line-height: 0.95;
+    color: #2E86C8;
+    white-space: nowrap;
+  }
+
+  #s04 .dato-rotulo {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #5B6B82;
+  }
+
+  #s04 .puntos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+
+  #s04 .punto {
+    background: #FFFFFF;
+    border: 2px solid #E1ECF4;
+    border-radius: 18px;
+    padding: 22px 26px;
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    font-size: 29px;
+    line-height: 1.35;
+  }
+
+  #s04 .punto svg {
+    flex: 0 0 34px;
+    margin-top: 4px;
+  }
+
+  #s04 .col-der {
+    flex: 0 0 490px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  #s04 .img-card {
+    flex: 1 1 0;
+    min-height: 0;
+  }
+
+  #s04 .pie-img {
+    margin: 0;
+    background: #EAF5FC;
+    border: 2px solid #8FD3F4;
+    border-radius: 16px;
+    padding: 18px 22px;
+    font-size: 28px;
+    line-height: 1.32;
+    color: #2B3440;
+    text-align: center;
+  }
+
+  /* ================= s05: DENSIDAD DEL AIRE EN LA PAZ ================= */
+  #s05 .contenido {
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  #s05 .zona-img {
+    display: grid;
+    grid-template-columns: 245px 660px 245px;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    height: 304px;
+  }
+
+  #s05 .etiqueta-izq {
+    align-self: start;
+    padding-top: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+  }
+
+  #s05 .etiqueta-der {
+    align-self: end;
+    padding-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+  }
+
+  #s05 .tag-presion {
+    font-family: 'Roboto Condensed', 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1;
+    padding: 12px 18px;
+    border-radius: 14px;
+    white-space: nowrap;
+  }
+
+  #s05 .tag-cumbre {
+    background: #EAF5FC;
+    border: 2px solid #2E86C8;
+    color: #2E86C8;
+  }
+
+  #s05 .tag-mar {
+    background: #FFFFFF;
+    border: 2px solid #8FD3F4;
+    color: #5B6B82;
+  }
+
+  #s05 .img-card {
+    height: 304px;
+    padding: 12px;
+  }
+
+  #s05 .frase-central {
+    margin: 0;
+    font-size: 29px;
+    line-height: 1.35;
+    text-align: center;
+    padding: 0 36px;
+  }
+
+  #s05 .frase-central b {
+    color: #2E86C8;
+  }
+
+  #s05 .comparacion {
+    background: #FFFFFF;
+    border: 2px solid #D8E7F3;
+    border-top: 6px solid #8FD3F4;
+    border-radius: 20px;
+    padding: 20px 36px;
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 22px;
+    flex-wrap: nowrap;
+  }
+
+  #s05 .dato-principal {
+    font-family: 'Roboto Condensed', 'Arial Narrow', Arial, sans-serif;
+    font-size: 94px;
+    font-weight: 700;
+    line-height: 1;
+    color: #2E86C8;
+    white-space: nowrap;
+  }
+
+  #s05 .dato-conector {
+    font-size: 30px;
+    color: #5B6B82;
+    white-space: nowrap;
+  }
+
+  #s05 .dato-secundario {
+    font-family: 'Roboto Condensed', 'Arial Narrow', Arial, sans-serif;
+    font-size: 58px;
+    font-weight: 700;
+    line-height: 1;
+    color: #5B6B82;
+    white-space: nowrap;
+  }
+
+  /* ================= s06: HUMEDAD ESPECÍFICA ================= */
+  #s06 .contenido {
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 32px;
+  }
+
+  #s06 .eq-linea {
+    background: #FFFFFF;
+    border: 2px solid #D8E7F3;
+    border-top: 6px solid #2E86C8;
+    border-radius: 22px;
+    padding: 26px 24px;
+    flex: 0 0 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #s06 .eq-linea math {
+    font-size: 50px;
+    color: #2B3440;
+  }
+
+  #s06 .tarjetas {
+    flex: 1 1 0;
+    display: flex;
+    align-items: stretch;
+    gap: 28px;
+  }
+
+  #s06 .tarjeta {
+    flex: 1 1 0;
+    background: #FFFFFF;
+    border: 2px solid #D8E7F3;
+    border-left: 8px solid #8FD3F4;
+    border-radius: 22px;
+    padding: 28px 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  #s06 .tarjeta.resaltada {
+    background: #F4FAFE;
+    border-color: #8FD3F4;
+    border-left: 8px solid #2E86C8;
+  }
+
+  #s06 .tarjeta-titulo {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 700;
+    color: #5B6B82;
+  }
+
+  #s06 .tarjeta-indicador {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 36px;
+    flex: 1 1 auto;
+  }
+
+  #s06 .simbolo-grande {
+    font-family: 'Cambria Math', 'STIX Two Math', 'Times New Roman', serif;
+    font-size: 112px;
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1;
+    color: #2E86C8;
+  }
+
+  #s06 .simbolo-grande sub {
+    font-size: 62px;
+    font-style: italic;
+  }
+
+  #s06 .conector-centro {
+    flex: 0 0 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* ================= s08: FRUTO CLIMATÉRICO ================= */
+  #s08 .contenido {
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 30px;
+  }
+
+  #s08 .img-card {
+    height: 368px;
+    width: 100%;
+    padding: 18px 28px;
+  }
+
+  #s08 .tarjetas-subida {
+    flex: 1 1 0;
+    display: flex;
+    gap: 36px;
+  }
+
+  #s08 .card-subida {
+    flex: 1 1 0;
+    background: #FFFFFF;
+    border: 2px solid #D8E7F3;
+    border-top: 7px solid #2E86C8;
+    border-radius: 22px;
+    padding: 24px 36px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  #s08 .card-subida span {
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #2B3440;
+  }
+
+  #s08 .badge-flecha {
+    width: 104px;
+    height: 104px;
+    border-radius: 20px;
+    background: #EAF5FC;
+    border: 2px solid #8FD3F4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 104px;
+  }
+
+  /* ================= s10: IF-11 ================= */
+  #s10 .contenido {
+    gap: 56px;
+    align-items: center;
+  }
+
+  #s10 .col-texto {
+    flex: 1 1 0;
+    background: #FFFFFF;
+    border: 2px solid #D8E7F3;
+    border-left: 10px solid #2E86C8;
+    border-radius: 0 24px 24px 0;
+    padding: 48px 46px;
+  }
+
+  #s10 .texto-grande {
+    margin: 0;
+    font-size: 44px;
+    font-weight: 500;
+    line-height: 1.42;
+    color: #2B3440;
+  }
+
+  #s10 .col-portada {
+    flex: 0 0 430px;
+    height: 575px;
+  }
+
+  /* ================= s11: TEMPERATURA EXTERIOR DE PROYECTO ================= */
+  #s11 .contenido {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+  }
+
+  #s11 .eq-proy {
+    width: 100%;
+    max-width: 1040px;
+    background: #FFFFFF;
+    border: 2px solid #D8E7F3;
+    border-top: 6px solid #8FD3F4;
+    border-radius: 24px;
+    padding: 36px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #s11 .eq-proy math {
+    font-size: 68px;
+    color: #2B3440;
+  }
+
+  #s11 .flecha-abajo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 64px;
+  }
+
+  #s11 .resultado-box {
+    width: 100%;
+    max-width: 1040px;
+    background: #EAF5FC;
+    border: 4px solid #2E86C8;
+    border-radius: 26px;
+    padding: 34px 48px;
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 24px;
+  }
+
+  #s11 .res-var {
+    font-family: 'Cambria Math', 'STIX Two Math', 'Times New Roman', serif;
+    font-size: 86px;
+    font-weight: 700;
+    color: #5B6B82;
+    line-height: 1;
+  }
+
+  #s11 .res-var i {
+    font-style: italic;
+  }
+
+  #s11 .res-var sub {
+    font-size: 46px;
+    font-style: normal;
+    font-family: Roboto, Arial, sans-serif;
+    font-weight: 700;
+  }
+
+  #s11 .res-valor {
+    font-family: 'Roboto Condensed', 'Arial Narrow', Arial, sans-serif;
+    font-size: 112px;
+    font-weight: 700;
+    line-height: 1;
+    color: #2E86C8;
+  }
+  /* Retoques tras revisar las capturas */
+  #s05 .dato-principal { font-size: 78px; }
+  #s05 .dato-secundario { font-size: 48px; }
+  #s05 .dato-conector { font-size: 27px; }
+  #s05 .comparacion { gap: 18px; padding: 22px 20px; }
+  #s05 .tag-presion { font-size: 34px; }
+  #s05 .zona-img svg { flex: 0 0 42px; }
+  #s06 .eq-linea { padding: 8px 24px; }
+  #s06 .eq-linea math { font-size: 59px; }
